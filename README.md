@@ -1,0 +1,1 @@
+# egyptology-scholarships-2027
